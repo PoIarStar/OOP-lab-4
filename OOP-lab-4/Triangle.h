@@ -5,7 +5,8 @@
 
 
 #define EPS 10e-6
-#define LESS(x, y) ((x) - (y) < EPS)
+#define EQUAL(x, y) (std::abs((x) - (y)) < EPS)
+#define LESS(x, y) (((x) - (y) < EPS) && !EQUAL((x),(y)))
 
 
 class Triangle
