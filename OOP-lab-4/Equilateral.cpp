@@ -24,8 +24,10 @@ Equilateral::Equilateral(const Equilateral& other): Triangle(other)
 
 Equilateral& Equilateral::operator=(const Equilateral& other)
 {
-	*a = *b = *c = *other.a;
-	*area = *other.area;
+	if (this != &other) {
+		*a = *b = *c = *other.a;
+		*area = *other.area;
+	}
 	return *this;
 }
 

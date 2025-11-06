@@ -27,7 +27,7 @@ public:
 	Triangle(double a, double b, double c);
 	Triangle(const Triangle& other);
 	Triangle& operator=(const Triangle& other);
-	~Triangle();
+	virtual ~Triangle();
 
 	void set_a(double lenght);
 	void set_b(double lenght);

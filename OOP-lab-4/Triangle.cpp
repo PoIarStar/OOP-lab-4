@@ -22,18 +22,18 @@ Triangle::Triangle(double a, double b, double c)
 
 }
 
-Triangle::Triangle(const Triangle& other)
+Triangle::Triangle(const Triangle& other): Triangle()
 {
-    this->a = new double(*other.a);
-    this->b = new double(*other.b);
-    this->c = new double(*other.c);
+    *this = other;
 }
 
 Triangle& Triangle::operator=(const Triangle& other)
 {
-    this->a = new double(*other.a);
-    this->b = new double(*other.b);
-    this->c = new double(*other.c);
+    if (this != &other) {
+        this->a = new double(*other.a);
+        this->b = new double(*other.b);
+        this->c = new double(*other.c);
+    }
     return *this;
 }
 
